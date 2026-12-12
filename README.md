@@ -1,5 +1,7 @@
 # Harbor Policy Desk
 
+Harbor helps staff at a fictional drug and alcohol treatment center answer general administrative questions. Choose a department, ask a question and compare the answer to the numbered policy excerpts. Try “What is the reservation deadline for a Saturday visit?” Then ask “Where should visitors check in?”
+
 ## Project Information
 
 - **Student:** RICHARD ORTIZ
@@ -12,11 +14,9 @@
 
 ## Project links
 
-**Live demo** · [Open Harbor](REPLACE_WITH_STREAMLIT_URL)  
-**Repository** · [View source](REPLACE_WITH_GITHUB_URL)  
-**Case study** · [Download the report](Report.docx)
-
-Harbor helps staff at a fictional drug and alcohol treatment center answer general administrative questions. Choose a department, ask a question and compare the answer to the numbered policy excerpts. Try “What is the reservation deadline for a Saturday visit?” Then ask “Where should visitors check in?”
+**Live demo** · [Open Harbor](https://harbor-recovery-center.streamlit.app/)  
+**Repository** · [View source](https://github.com/rortiz55-svg/harbor-policy-desk./)  
+**Case study** · [Read the project report](Report.pdf)
 
 ## Run locally
 
